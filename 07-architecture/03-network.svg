@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ddd"/></marker></defs><rect width="100%" height="100%" fill="#080808"/>
+<text x="68" y="55" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#b9b9b9" text-anchor="start">ENGINEERING CASE STUDY   /   AWS EKS DISASTER RECOVERY   /   03</text>
+<line x1="68" y1="78" x2="1532" y2="78" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="155" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" fill="#ffffff" text-anchor="start">Network topology</text>
+<text x="70" y="203" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" fill="#b9b9b9" text-anchor="start">Two availability zones; workers use private subnets and a single NAT gateway.</text>
+<line x1="68" y1="824" x2="1532" y2="824" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#b9b9b9" text-anchor="start">HAFIZ MOHAMMAD SUNASARA   /   DEC 2026</text>
+<text x="1532" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#b9b9b9" text-anchor="end">TERRAFORM  /  EKS  /  KASTEN  /  S3</text>
+<text x="70" y="267" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#b9b9b9" text-anchor="start">CONTROL PLANE AND MANAGEMENT ACCESS</text>
+<rect x="105" y="280" width="410" height="105" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="125" y="324" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">EKS API endpoint</text>
+<text x="125" y="358" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Public /32 + private access</text>
+<rect x="565" y="280" width="410" height="105" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="585" y="324" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Internet gateway</text>
+<text x="585" y="358" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Attached to recoverable VPC</text>
+<rect x="1025" y="280" width="470" height="105" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="1045" y="324" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Management host</text>
+<text x="1045" y="358" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Separate VPC / SSH access</text>
+<rect x="70" y="405" width="1460" height="385" rx="14" fill="#0d0d0d" stroke="#888" stroke-width="2"/>
+<text x="95" y="435" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">RECOVERABLE VPC 10.50.0.0/16</text>
+<rect x="105" y="450" width="685" height="305" rx="14" fill="#101010" stroke="#666" stroke-width="2"/>
+<text x="125" y="483" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">AVAILABILITY ZONE A</text>
+<rect x="125" y="505" width="645" height="95" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="145" y="549" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Public subnet</text>
+<text x="145" y="583" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">10.50.1.0/24 / single NAT</text>
+<rect x="125" y="630" width="645" height="95" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="145" y="674" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Private subnet</text>
+<text x="145" y="708" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">10.50.11.0/24 / EKS worker</text>
+<line x1="447" y1="600" x2="447" y2="630" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="810" y="450" width="685" height="305" rx="14" fill="#101010" stroke="#666" stroke-width="2"/>
+<text x="830" y="483" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">AVAILABILITY ZONE B</text>
+<rect x="830" y="505" width="645" height="95" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="850" y="549" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Public subnet</text>
+<text x="850" y="583" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">10.50.2.0/24</text>
+<rect x="830" y="630" width="645" height="95" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="850" y="674" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Private subnet</text>
+<text x="850" y="708" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">10.50.12.0/24 / EKS worker</text>
+<line x1="1152" y1="600" x2="1152" y2="630" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<line x1="770" y1="385" x2="770" y2="405" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<line x1="810" y1="600" x2="790" y2="600" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+</svg>

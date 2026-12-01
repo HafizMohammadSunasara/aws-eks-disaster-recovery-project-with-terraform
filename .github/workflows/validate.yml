@@ -1,0 +1,24 @@
+name: Configuration and evidence validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash 09-validation/verify-evidence.sh
+      - run: sha256sum -c 09-validation/ORIGINAL-SOURCE.sha256
+      - run: find 03-kasten-configuration 05-disaster-recovery 09-validation -name '*.sh' -print0 | xargs -0 -n1 bash -n
+  terraform:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        stack: [01-permanent-infrastructure, 02-eks-infrastructure]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.17.2
+      - run: terraform -chdir=${{ matrix.stack }} init -backend=false -input=false
+      - run: terraform -chdir=${{ matrix.stack }} validate

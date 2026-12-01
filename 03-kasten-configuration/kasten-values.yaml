@@ -1,0 +1,11 @@
+global:
+  persistence:
+    storageClass: gp3
+
+auth:
+  tokenAuth:
+    enabled: true
+
+serviceAccount:
+  create: false
+  name: kasten-aws

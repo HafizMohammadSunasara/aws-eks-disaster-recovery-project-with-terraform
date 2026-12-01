@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ddd"/></marker></defs><rect width="100%" height="100%" fill="#080808"/>
+<text x="68" y="55" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#b9b9b9" text-anchor="start">ENGINEERING CASE STUDY   /   AWS EKS DISASTER RECOVERY   /   05</text>
+<line x1="68" y1="78" x2="1532" y2="78" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="155" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" fill="#ffffff" text-anchor="start">Controlled disaster</text>
+<text x="70" y="203" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" fill="#b9b9b9" text-anchor="start">Only the recoverable Terraform stack is destroyed after a successful isolated restore.</text>
+<line x1="68" y1="824" x2="1532" y2="824" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#b9b9b9" text-anchor="start">HAFIZ MOHAMMAD SUNASARA   /   DEC 2026</text>
+<text x="1532" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#b9b9b9" text-anchor="end">TERRAFORM  /  EKS  /  KASTEN  /  S3</text>
+<rect x="70" y="270" width="460" height="160" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="90" y="314" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">01  Preflight</text>
+<text x="90" y="348" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Exported application + catalog</text>
+<text x="90" y="376" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Isolated restore and hash match</text>
+<rect x="570" y="270" width="460" height="160" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="590" y="314" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">02  Review</text>
+<text x="590" y="348" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Saved destroy plan</text>
+<text x="590" y="376" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">61 resources approved for deletion</text>
+<rect x="1070" y="270" width="460" height="160" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="1090" y="314" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">03  Destroy</text>
+<text x="1090" y="348" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">EKS / VPC / managed resources</text>
+<text x="1090" y="376" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Verify old cluster is absent</text>
+<line x1="530" y1="350" x2="570" y2="350" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<line x1="1030" y1="350" x2="1070" y2="350" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="70" y="490" width="1460" height="230" rx="14" fill="#101010" stroke="#aaa" stroke-width="2"/>
+<text x="100" y="537" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#b9b9b9" text-anchor="start">SURVIVING FAILURE DOMAIN</text>
+<rect x="100" y="565" width="640" height="120" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="120" y="609" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">S3 Terraform state</text>
+<text x="120" y="643" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Permanent stack remains intact</text>
+<rect x="850" y="565" width="640" height="120" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="870" y="609" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">S3 Kasten exports</text>
+<text x="870" y="643" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">287 objects / 29.0 MiB observed</text>
+<text x="70" y="775" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" fill="#b9b9b9" text-anchor="start">Boundary: old EBS artifacts were not independently proven deleted.</text>
+</svg>

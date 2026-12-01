@@ -1,0 +1,16 @@
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/*.tfplan.*
+**/crash.log
+**/.env
+**/*.pem
+**/*.key
+**/kubeconfig*
+**/backend.tf.bootstrap-original
+**/local-secrets/
+**/terraform.tfvars.local
+*.tar.gz
+PRIVATE-EVIDENCE-DO-NOT-PUBLISH/
+__pycache__/

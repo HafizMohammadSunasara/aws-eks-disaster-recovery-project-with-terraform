@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ddd"/></marker></defs><rect width="100%" height="100%" fill="#080808"/>
+<text x="68" y="55" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#b9b9b9" text-anchor="start">ENGINEERING CASE STUDY   /   AWS EKS DISASTER RECOVERY   /   02</text>
+<line x1="68" y1="78" x2="1532" y2="78" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="155" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" fill="#ffffff" text-anchor="start">System architecture</text>
+<text x="70" y="203" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" fill="#b9b9b9" text-anchor="start">Permanent storage remains independent of the replaceable EKS stack.</text>
+<line x1="68" y1="824" x2="1532" y2="824" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#b9b9b9" text-anchor="start">HAFIZ MOHAMMAD SUNASARA   /   DEC 2026</text>
+<text x="1532" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#b9b9b9" text-anchor="end">TERRAFORM  /  EKS  /  KASTEN  /  S3</text>
+<rect x="70" y="245" width="1000" height="545" rx="14" fill="#0d0d0d" stroke="#888" stroke-width="2"/>
+<text x="94" y="280" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start">RECOVERABLE STACK  /  AWS REGION</text>
+<rect x="88" y="450" width="964" height="322" rx="8" fill="#0b0b0b" stroke="#777" stroke-width="2"/>
+<text x="102" y="469" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#b9b9b9" text-anchor="start">VPC 10.50.0.0/16  /  PRIVATE WORKLOADS</text>
+<rect x="100" y="310" width="440" height="115" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="120" y="354" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">EKS control plane</text>
+<text x="120" y="388" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Managed Kubernetes 1.35</text>
+<rect x="570" y="310" width="470" height="115" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="590" y="354" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">IAM / OIDC</text>
+<text x="590" y="388" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">IRSA for Kasten; Pod Identity for CSI</text>
+<rect x="100" y="475" width="440" height="125" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="120" y="519" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Private EC2 workers</text>
+<text x="120" y="553" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">2 nodes across 2 AZs</text>
+<rect x="570" y="475" width="470" height="125" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="590" y="519" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Kasten K10 9.0.12</text>
+<text x="590" y="553" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Backup and catalog recovery</text>
+<rect x="100" y="650" width="440" height="110" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="120" y="694" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">PostgreSQL 16</text>
+<text x="120" y="728" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">dr-demo / StatefulSet</text>
+<rect x="570" y="650" width="470" height="110" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="590" y="694" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Encrypted EBS gp3</text>
+<text x="590" y="728" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">5 GiB PVC / CSI snapshots</text>
+<line x1="320" y1="425" x2="320" y2="475" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<line x1="805" y1="425" x2="805" y2="475" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<line x1="320" y1="600" x2="320" y2="650" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<line x1="540" y1="705" x2="570" y2="705" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="1110" y="245" width="420" height="545" rx="14" fill="#0d0d0d" stroke="#888" stroke-width="2"/>
+<text x="1132" y="282" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">PERMANENT / OUTSIDE VPC</text>
+<rect x="1130" y="320" width="380" height="140" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="1150" y="364" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">S3 state</text>
+<text x="1150" y="398" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">permanent/ and eks/</text>
+<rect x="1130" y="525" width="380" height="140" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="1150" y="569" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">S3 backups</text>
+<text x="1150" y="603" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#b9b9b9" text-anchor="start">Application + catalog exports</text>
+<line x1="1040" y1="538" x2="1130" y2="590" stroke="#dddddd" stroke-width="2.5" marker-end="url(#arrow)" />
+<text x="1140" y="716" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" fill="#b9b9b9" text-anchor="start">Versioned / SSE-S3</text>
+<text x="1140" y="746" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" fill="#b9b9b9" text-anchor="start">Public access blocked</text>
+</svg>

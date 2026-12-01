@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ddd"/></marker></defs><rect width="100%" height="100%" fill="#080808"/>
+<text x="68" y="55" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#b9b9b9" text-anchor="start">ENGINEERING CASE STUDY   /   AWS EKS DISASTER RECOVERY   /   08</text>
+<line x1="68" y1="78" x2="1532" y2="78" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="155" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" fill="#ffffff" text-anchor="start">What survived the disaster?</text>
+<text x="70" y="203" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" fill="#b9b9b9" text-anchor="start">A practical stateful Kubernetes recovery experiment — December 2026.</text>
+<line x1="68" y1="824" x2="1532" y2="824" stroke="#dddddd" stroke-width="2.5"  />
+<text x="68" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#b9b9b9" text-anchor="start">HAFIZ MOHAMMAD SUNASARA   /   DEC 2026</text>
+<text x="1532" y="861" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#b9b9b9" text-anchor="end">TERRAFORM  /  EKS  /  KASTEN  /  S3</text>
+<text x="70" y="300" font-family="DejaVu Sans, sans-serif" font-size="56" font-weight="700" fill="#ffffff" text-anchor="start">61 resources destroyed.</text>
+<text x="70" y="375" font-family="DejaVu Sans, sans-serif" font-size="56" font-weight="700" fill="#ffffff" text-anchor="start">61 resources recreated.</text>
+<text x="70" y="450" font-family="DejaVu Sans, sans-serif" font-size="56" font-weight="700" fill="#ffffff" text-anchor="start">5 customer records recovered.</text>
+<rect x="70" y="505" width="460" height="155" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="92" y="577" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700" fill="#ffffff" text-anchor="start">54m 33s</text>
+<text x="92" y="613" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">Observed window</text>
+<text x="92" y="641" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b9b9b9" text-anchor="start">Delete request to SQL export</text>
+<rect x="570" y="505" width="460" height="155" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="592" y="577" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700" fill="#ffffff" text-anchor="start">0 / 5</text>
+<text x="592" y="613" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">Test records lost</text>
+<text x="592" y="641" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b9b9b9" text-anchor="start">Not a zero-minute RPO claim</text>
+<rect x="1070" y="505" width="460" height="155" rx="14" fill="#151515" stroke="#555555" stroke-width="2"/>
+<text x="1092" y="577" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700" fill="#ffffff" text-anchor="start">PASS</text>
+<text x="1092" y="613" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">Data integrity</text>
+<text x="1092" y="641" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b9b9b9" text-anchor="start">SHA256 and byte comparison</text>
+<text x="70" y="753" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="700" fill="#ffffff" text-anchor="start">Built. Destroyed. Recovered. Verified.</text>
+</svg>
